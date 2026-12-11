@@ -3,7 +3,7 @@
 <table border="0">
   <tr>
     <td width="60%" valign="top">
-     <h1>Hey there! 👋</h1>
+     <h1>Hey there</h1>
 <blockquote>
   <i>"Many things are incomprehensible to us not because our concepts are weak, but because those things lie outside the circle of our concepts."</i>
   <br/>— <b>Kozma Prutkov</b>
