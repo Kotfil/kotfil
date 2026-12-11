@@ -3,10 +3,17 @@
 <table border="0">
   <tr>
     <td width="60%" valign="top">
-      <h1>Full-Stack Developer</h1>
-      <h3>6+ Years of Expertise</h3>
+     <h1>Hey there! 👋</h1>
+<blockquote>
+  <i>"Many things are incomprehensible to us not because our concepts are weak, but because those things lie outside the circle of our concepts."</i>
+  <br/>— <b>Kozma Prutkov</b>
+</blockquote>
       <p>
-        I am a highly skilled and detail-oriented developer with over 6 years of experience in building and deploying modern, scalable web applications. I started my career as a freelancer, focusing on creating robust solutions for businesses of all sizes, and have since developed a strong expertise in full-stack development with an emphasis on clean code, scalable architecture, and high-quality testing.
+       Welcome to my page! Here, I periodically share insights into my work, development processes, and various thoughts from the world of software development.
+
+Right now, AI is driving the digital technosphere forward, and I’m genuinely pleased to see more and more people joining this movement—starting to learn about IT and understand how technology works, at least at a basic level.
+
+I look forward to connecting with like-minded people. Have a great day, everyone.
       </p>
       <h3>🌐 Contact</h3>
       <p align="left">
